@@ -1,0 +1,23 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Detalhes do Livro</title>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<script defer src="assets/scripts/app.js"></script>
+<script defer src="assets/scripts/detalhes.js"></script>
+</head><body>
+<header>
+  <div class="container nav">
+    <div class="logo">📚 Biblioteca</div>
+    <nav class="row" style="margin-left:auto">
+      <a href="index.html">Home</a>
+      <a id="nav-cadastro" href="cadastro_itens.html" style="display:none">Cadastro</a>
+      <a id="nav-favs" href="favoritos.html" style="display:none">Favoritos</a>
+      <a id="nav-login" href="login.html">Login</a>
+      <button id="nav-logout" style="display:none" onclick="app.setUser(null)">Sair</button>
+    </nav>
+  </div>
+</header>
+<main class="container" id="content"></main>
+</body></html>

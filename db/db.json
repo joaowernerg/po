@@ -1,0 +1,146 @@
+{
+  "autores": [
+    {
+      "id": "f2696920-4a78-4efe-babf-9e0deedfeaf3",
+      "nome": "Machado de Assis",
+      "pais": "Brasil"
+    },
+    {
+      "id": "cc899bbf-fc62-4d3d-85f5-77cc8cae0508",
+      "nome": "Clarice Lispector",
+      "pais": "Brasil"
+    },
+    {
+      "id": "9dedded2-5121-43de-ab81-5b660af11ae3",
+      "nome": "J. K. Rowling",
+      "pais": "Reino Unido"
+    },
+    {
+      "id": "64ef6a3f-176e-4bf8-a16c-0ec80bb17002",
+      "nome": "George R. R. Martin",
+      "pais": "EUA"
+    },
+    {
+      "id": "c09dd81b-21d3-4535-ae4d-bc0c9d246fb8",
+      "nome": "Haruki Murakami",
+      "pais": "Japão"
+    },
+    {
+      "id": "b65fbd62-5e10-4867-845d-eefde8ad2b6a",
+      "nome": "Agatha Christie",
+      "pais": "Reino Unido"
+    },
+    {
+      "id": "072ca903-d7e7-4c21-b32c-b66333bdf0a9",
+      "nome": "J. R. R. Tolkien",
+      "pais": "Reino Unido"
+    },
+    {
+      "id": "115eb38c-9374-4990-9ac5-5d07e86ab6c0",
+      "nome": "Graciliano Ramos",
+      "pais": "Brasil"
+    },
+    {
+      "id": "f83aaa96-fc45-4620-ac5f-03af4ce6fb3b",
+      "nome": "Neil Gaiman",
+      "pais": "Reino Unido"
+    },
+    {
+      "id": "5f60ede6-a33a-4f37-8406-e349b8f6ff23",
+      "nome": "Isaac Asimov",
+      "pais": "EUA"
+    }
+  ],
+  "livros": [
+    {
+      "id": "e955cc6b-8812-4be0-a1d5-5d0106b2cb6f",
+      "titulo": "Os miseráveis",
+      "genero": "",
+      "ano": null,
+      "paginas": null,
+      "autorId": "b65fbd62-5e10-4867-845d-eefde8ad2b6a",
+      "imagem": "https://m.media-amazon.com/images/I/71T4OkBAt3L._SY425_.jpg",
+      "destaque": false,
+      "descricao": "Após cumprir pena de trabalhos forçados por quase vinte anos, Jean Valjean é posto em liberdade. Seu coração está cheio de ódio e rancor. Sem ser aceito em nenhum lugar, encontra abrigo na casa do bispo, que lhe oferece comida e pouso. Mas a amargura e a revolta que traz no coração fazem com que Jean Valjean não reconheça a generosidade recebida.A partir desse acontecimento, Jean Valjean vai descobrir uma fé que julgava morta dentro dele, e qualidades que também desconhecia haver em si próprio.",
+      "avaliacao": 4,
+      "localizacao": {
+        "cidade": "Belo Horizonte",
+        "lat": -19.92,
+        "lng": -43.94
+      },
+      "dataPublicacao": "2025-11-30"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true,
+      "avatar": "https://api.dicebear.com/8.x/personas/svg?seed=admin"
+    },
+    {
+      "id": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuário Comum",
+      "email": "user@abc.com",
+      "admin": false,
+      "avatar": "https://api.dicebear.com/8.x/personas/svg?seed=user"
+    }
+  ],
+  "favoritos": [
+    {
+      "id": "45247b74-9570-485f-a1a9-14f38f3d62ba",
+      "usuarioId": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "livroId": null
+    },
+    {
+      "id": "0d97b171-d081-454d-ae60-169dd67768dc",
+      "usuarioId": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "livroId": null
+    },
+    {
+      "id": "95acc7b5-d005-4765-ab18-a1fd83ff550c",
+      "usuarioId": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "livroId": null
+    },
+    {
+      "id": "4df0b8c0-8e9f-4142-b891-d61f01898333",
+      "usuarioId": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "livroId": null
+    },
+    {
+      "id": "a3790a1e-6941-4254-979e-8d0e9c3b1b08",
+      "usuarioId": "c77302d4-beb9-4432-a548-2c19cd9853b0",
+      "livroId": null
+    },
+    {
+      "id": "d0569d15-d986-45f5-af8f-a6a27416cb71",
+      "usuarioId": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "livroId": null
+    },
+    {
+      "id": "9d86de5e-4c94-4a2e-997d-69eb137b3263",
+      "usuarioId": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "livroId": null
+    },
+    {
+      "id": "7f170148-994b-4bf9-8b3c-61852980b7c7",
+      "usuarioId": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "livroId": null
+    },
+    {
+      "id": "5eb36ba5-e6aa-4a77-a643-62498dc66504",
+      "usuarioId": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "livroId": null
+    },
+    {
+      "id": "e88bf25f-a83e-4fb8-b04f-1b9de2b47955",
+      "usuarioId": "f07d4f56-79cb-4133-b0f9-491bbc499d3d",
+      "livroId": null
+    }
+  ]
+}

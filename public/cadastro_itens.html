@@ -1,0 +1,48 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cadastro de Itens</title>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<script defer src="assets/scripts/app.js"></script>
+<script defer src="assets/scripts/cadastro.js"></script>
+</head><body>
+<header>
+  <div class="container nav">
+    <div class="logo">📚 Biblioteca</div>
+    <nav class="row" style="margin-left:auto">
+      <a href="index.html">Home</a>
+      <a id="nav-cadastro" href="cadastro_itens.html" style="display:none">Cadastro</a>
+      <a id="nav-favs" href="favoritos.html" style="display:none">Favoritos</a>
+      <a id="nav-login" href="login.html">Login</a>
+      <button id="nav-logout" style="display:none" onclick="app.setUser(null)">Sair</button>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <h1>Cadastro de Livros (Admin)</h1>
+  <div id="guard" class="badge">Apenas administradores podem acessar.</div>
+  <div class="grid" style="grid-template-columns: 1fr 2fr">
+    <form id="formLivro" class="card p">
+      <div class="p">
+        <input class="input" name="titulo" placeholder="Título"/>
+        <input class="input" name="genero" placeholder="Gênero" style="margin-top:8px"/>
+        <input class="input" name="ano" placeholder="Ano" style="margin-top:8px"/>
+        <input class="input" name="paginas" placeholder="Páginas" style="margin-top:8px"/>
+        <select class="input" name="autorId" style="margin-top:8px"></select>
+        <input class="input" name="imagem" placeholder="Caminho da imagem (ex: assets/img/capa1.svg)" style="margin-top:8px"/>
+        <label style="display:flex; gap:8px; align-items:center; margin-top:8px">
+          <input type="checkbox" name="destaque"/> Destaque
+        </label>
+        <textarea class="input" name="descricao" placeholder="Descrição" style="margin-top:8px;height:120px"></textarea>
+        <button class="btn" style="margin-top:10px" type="submit">Salvar</button>
+      </div>
+    </form>
+    <div class="card p">
+      <div class="p">
+        <table class="table" id="tbl"></table>
+      </div>
+    </div>
+  </div>
+</main>
+</body></html>

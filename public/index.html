@@ -1,0 +1,65 @@
+
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Biblioteca | Home</title>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<script defer src="assets/scripts/app.js"></script>
+<script defer src="assets/scripts/home.js"></script>
+</head><body>
+<header>
+  <div class="container nav">
+    <div class="logo">📚 Biblioteca</div>
+    <nav class="row" style="margin-left:auto">
+      <a href="index.html">Home</a>
+      <a id="nav-cadastro" href="cadastro_itens.html" style="display:none">Cadastro</a>
+      <a id="nav-favs" href="favoritos.html" style="display:none">Favoritos</a>
+      <a id="nav-login" href="login.html">Login</a>
+      <button id="nav-logout" style="display:none" onclick="app.setUser(null)">Sair</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="left">
+      <h1>Encontre seu próximo livro favorito</h1>
+      <p>Pesquise por título, descrição ou gênero. Marque ❤️ e veja tudo na sua página de favoritos.</p>
+      <div class="row">
+        <input id="q" class="input" placeholder="Pesquisar livros..."/>
+        <button class="btn" id="btnBuscar">Buscar</button>
+        <button id="btnLimpar" class="icon-btn">Limpar</button>
+      </div>
+    </div>
+    <div>
+      <div class="author-card">
+        <img src="https://api.dicebear.com/8.x/personas/svg?seed=joao" width="72" height="72" alt="avatar"/>
+        <div>
+          <strong>João Werner</strong><br/>
+          ADS - PUC Minas | Desenvolvedor Front-End em formação<br/>
+          <small><a href="https://www.linkedin.com" target="_blank">LinkedIn</a> · <a href="#" target="_blank">Portfólio</a></small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <h2 style="margin-top:24px">Destaques</h2>
+  <div class="carousel" id="destaques">
+    <div class="carousel-track" id="track"></div>
+    <div class="controls">
+      <button class="icon-btn" id="prev">◀</button>
+      <button class="icon-btn" id="next">▶</button>
+    </div>
+  </div>
+
+  <h2 style="margin-top:24px">Catálogo</h2>
+  <div class="grid cards" id="cards"></div>
+
+  <h2 style="margin-top:24px">Visualização avançada</h2>
+  <canvas id="chart" height="120"></canvas>
+</main>
+
+<footer>Projeto acadêmico — JSON Server + Frontend estático</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body></html>
